@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sevgililer Günü</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Sadece index.html için özel buton */
+        .special-button {
+            background-color: rgb(245, 245, 245);
+            /* normalde kırmızı */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .special-button:hover {
+            background-color: rgb(227, 85, 191);
+            /* üzerine gelince pembe */
+            color: rgb(237, 195, 230);
+            /* yazı rengi değişsin */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Orta boy PNG görsel -->
+    <img src="valentines.png" alt="Kalp Görseli" class="middle-image">
+
+    <!-- Normal buton (kırmızı → pembe hover) -->
+    <button class="special-button" onclick="window.location.href='password.html'">
+        ❤️</button>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tekrar Dene</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        button {
+            background-color: #4d50ff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #e216a950;
+            transform: scale(1.05);
+        }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <h2>Sana inanmıyorum 💔</h2>
+    <p>Lütfen tekrar dene...</p>
+    <img src="crygirl.png" alt="Kırık Kalp" class="error-image">
+
+    <button onclick="showMessage()"> Kalbim bir kez daha denemeyi kaldıramaz</button>
+
+    <script>
+        function showMessage() {
+            alert("Her deneme biraz daha parçamı alıyor...");
+            window.location.href = 'password.html';
+        }
+    </script>
+</body>
+
+</html>

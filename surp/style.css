@@ -1,0 +1,185 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: darkred;
+
+  /* Arka plan */
+  background-color: pink;
+  background-image: url("background.jpg");
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+
+.lock-image {
+  width: 100px;        /* resmin boyutu */
+  margin-bottom: 15px; /* input ile arasındaki boşluk */
+  display: block;      /* ortalanması için */
+}
+.heart-button {
+  margin: 10px;
+  padding: 15px 25px;
+  font-size: 18px;
+  color: rgb(84, 16, 16);
+  background-color: red;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.heart-button:hover {
+  transform: scale(1.1);
+  background-color: darkred;
+}
+h2 {
+  font-family: "Lucida Handwriting", cursive;
+}
+input[type="password"] {
+  width: 300px;   /* kutuyu genişlet */
+  font-family: "Lucida Handwriting", cursive;
+  font-size: 18px;
+  padding: 10px;
+  border: 2px solid darkred;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.gift-box {
+  width: 150px;        /* kutu boyutu */
+  margin: 20px;        /* aralarındaki boşluk */
+  cursor: pointer;     /* üzerine gelince el işareti */
+  transition: transform 0.2s;
+}
+
+.gift-box:hover {
+  transform: scale(1.1); /* hover efekti */
+}
+.error-image {
+  width: 150px;        /* resmin boyutu */
+  margin: 20px auto;   /* ortalamak için */
+  display: block;      /* ortalanması için */
+}
+button {
+    background-color: #990000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: url('kalp.png') 16 16, auto; /* Mouse imlecini ruj yap */
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #99005c;
+    transform: scale(1.05);
+}
+button:hover {
+    background-color: #bd22a4;
+    transform: scale(1.05);
+}
+.middle-image {
+  width: 500px;       /* orta boy */
+  height: auto;       /* orantılı */
+  margin: 20px auto;  /* ortalamak için */
+  display: block;     /* ortalanması için */
+}
+p {
+  font-style: italic;       /* yazıyı sola yatık yapar */
+  line-height: 1.6;         /* satırlar arası boşluk */
+  text-align: left;         /* sola hizalama */
+  margin: 20px auto;        /* kenarlardan boşluk */
+  max-width: 600px;         /* yazıyı belli genişlikte tutar */
+}
+.letter-text {
+  font-style: italic;
+  line-height: 1.6;
+  text-align: left;
+  margin: 20px auto;
+  max-width: 600px;
+}
+.photo-row {
+  display: flex;             /* yan yana dizmek için */
+  justify-content: center;   /* ortala */
+  gap: 20px;                 /* aralarına boşluk koy */
+  margin: 20px 0;
+}
+
+.photo-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.polaroid {
+  background: white;
+  padding: 10px 10px 25px 10px; /* alt kısmı daha uzun */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 180px;
+  transform: rotate(-2deg); /* hafif eğim */
+}
+
+.polaroid:nth-child(2) {
+  transform: rotate(2deg); /* ortadaki biraz farklı açı */
+}
+
+.polaroid img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.polaroid p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 8px;
+  font-family: "Lucida Handwriting", cursive;
+}
+video {
+  width: 70%;       /* sayfanın %70’i kadar genişlik */
+  max-width: 800px; /* en fazla 800px */
+  height: auto;     /* orantılı yükseklik */
+  display: block;
+  margin: 20px auto; /* ortala */
+  border-radius: 12px; /* köşeleri yuvarlat */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* hafif gölge */
+}
+/* Telefonlar için özel ayarlar (Maksimum 600px genişlik) */
+@media screen and (max-width: 600px) {
+    .gift-wrapper {
+        flex-direction: column; /* Kutuları yan yana değil, alt alta dizer */
+        gap: 30px; /* Alt alta gelen kutuların arasına boşluk koyar */
+    }
+
+    .main-container {
+        width: 85%; /* Telefon ekranında kutunun çok geniş kalmasını engeller */
+        padding: 20px;
+    }
+
+    .gift-box {
+        width: 120px; /* Telefon ekranında kutuları biraz küçültür */
+    }
+
+    h2 {
+        font-size: 1.5rem; /* Başlığı telefon boyutuna göre ayarlar */
+    }
+}
+
+.middle-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}

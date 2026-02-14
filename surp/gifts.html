@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hediye Paketleri</title>
+    <style>
+        body {
+            /* Arka Plan Ayarları */
+            background-image: url('cloud.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            /* Yerleşim Ayarları */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+
+        /* İçerik Kutusu (Hediye ve Başlığı Gruplar) */
+        .main-container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.7);
+            /* Hafif şeffaf beyaz cam efekti */
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            /* Arka planı hafif bulanıklaştırır, çok şık durur */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin-bottom: 30px;
+            color: #4a4a4a;
+        }
+
+        .gift-wrapper {
+            display: flex;
+            gap: 20px;
+            /* Kutular arasındaki boşluk */
+            justify-content: center;
+        }
+
+        .gift-box {
+            width: 150px;
+            /* Kutuların boyutu */
+            transition: transform 0.3s ease;
+            /* Üzerine gelince büyüme efekti */
+            cursor: pointer;
+        }
+
+        .gift-box:hover {
+            transform: scale(1.1);
+            /* Fare ile gelince %10 büyür */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+        <h2>Hediye Paketini Seç</h2>
+
+        <div class="gift-wrapper">
+            <a href="letter.html">
+                <img src="gift.png" alt="Paket 1 (Mektup)" class="gift-box">
+            </a>
+
+            <a href="video.html">
+                <img src="gift.png" alt="Paket 2 (Video)" class="gift-box">
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
